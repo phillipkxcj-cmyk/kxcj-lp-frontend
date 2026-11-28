@@ -19,3 +19,8 @@
     width: 50%;
     max-width: 800px;
   }
+
+  .about-page .image-container-supporters img {
+    width: 85%;
+    max-width: 1200px;
+  }

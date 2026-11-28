@@ -31,7 +31,7 @@ function History() {
   const history = data?.allHistory[0]; // Get the first supporter
 
   return (
-    <div className="background-test-supporters">
+    <div className="background-test-supporters about-page">
       <div className="image-container-supporters">
         {history ? (
           <img
