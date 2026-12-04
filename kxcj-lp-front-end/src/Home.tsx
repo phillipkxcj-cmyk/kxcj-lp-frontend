@@ -7,6 +7,7 @@ import Schedule from "../src/assets/planks_panda/Schedule_Plank.png";
 import About from "../src/assets/planks_panda/About_Plank.png";
 import Shop from "../src/assets/Shop_Plank.png";
 import logo from "../src/assets/logo_white_2.png";
+import SurveyButton from "../src/assets/Survey_Button.png";
 import { useMediaQuery } from "react-responsive";
 import { useQuery, gql } from "@apollo/client";
 import ErrorState from "./lib/ErrorState";
@@ -31,6 +32,8 @@ function Home() {
 
   const logoImage = data?.allHome?.[0].image?.asset?.url ?? logo;
   const listenNowUrl = "http://216.115.15.236:8888/KXCJ";
+  const surveyUrl =
+    "https://docs.google.com/forms/d/e/1FAIpQLSd-bLZXfco_61cxmhEnO8AUcyp1VSD1l5DK36GRlLy-u6hs0Q/viewform";
 
   const openStream = () => {
     const streamWindow = window.open(
@@ -50,6 +53,14 @@ function Home() {
         <div className="logo">
           <img src={logoImage} alt="logo" />
         </div>
+        <a
+          href={surveyUrl}
+          className="survey-button"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <img src={SurveyButton} alt="Take the KXCJ 2026 Survey" />
+        </a>
         <div className="buttons-home">
           {isMobile ? (
             <a href="/">
