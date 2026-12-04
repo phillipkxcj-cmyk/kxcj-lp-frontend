@@ -1,5 +1,9 @@
 import "../styles/buttons.css";
 import { useNavigate } from "react-router-dom";
+import SurveyButton from "../assets/Survey_Button.png";
+
+export const SURVEY_URL =
+  "https://docs.google.com/forms/d/e/1FAIpQLSd-bLZXfco_61cxmhEnO8AUcyp1VSD1l5DK36GRlLy-u6hs0Q/viewform";
 
 type props = {
   back?: boolean;
@@ -7,6 +11,7 @@ type props = {
   listenNow?: boolean;
   cal?: boolean;
   about?: boolean;
+  survey?: boolean;
 };
 
 function SideButtons(props: props) {
@@ -29,6 +34,16 @@ function SideButtons(props: props) {
 
   return (
       <div className="side_buttons">
+        {props.survey && (
+          <a
+            href={SURVEY_URL}
+            className="survey-side"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <img src={SurveyButton} alt="Take the KXCJ 2026 Survey" />
+          </a>
+        )}
         {back && (
           <button
             className="button-wood-plank back"

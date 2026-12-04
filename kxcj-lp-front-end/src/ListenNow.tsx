@@ -19,8 +19,8 @@ function ListenNow() {
   return (
     <div>
       <div className="listenNowContainer">
-        <div className="sidebar">
-          <SideButtons currentPage={location.pathname} listenNow cal about/>
+        <div className="sidebar listen-sidebar">
+          <SideButtons currentPage={location.pathname} listenNow cal about survey />
         </div>
         <div className="content">
           <div className="buttons-listen-now">

@@ -11,6 +11,7 @@ import SurveyButton from "../src/assets/Survey_Button.png";
 import { useMediaQuery } from "react-responsive";
 import { useQuery, gql } from "@apollo/client";
 import ErrorState from "./lib/ErrorState";
+import { SURVEY_URL } from "./lib/SideButtons";
 
 const GET_INVOVLED_QUERY = gql`
   query GetHome {
@@ -32,8 +33,6 @@ function Home() {
 
   const logoImage = data?.allHome?.[0].image?.asset?.url ?? logo;
   const listenNowUrl = "http://216.115.15.236:8888/KXCJ";
-  const surveyUrl =
-    "https://docs.google.com/forms/d/e/1FAIpQLSd-bLZXfco_61cxmhEnO8AUcyp1VSD1l5DK36GRlLy-u6hs0Q/viewform";
 
   const openStream = () => {
     const streamWindow = window.open(
@@ -54,7 +53,7 @@ function Home() {
           <img src={logoImage} alt="logo" />
         </div>
         <a
-          href={surveyUrl}
+          href={SURVEY_URL}
           className="survey-button"
           target="_blank"
           rel="noreferrer"

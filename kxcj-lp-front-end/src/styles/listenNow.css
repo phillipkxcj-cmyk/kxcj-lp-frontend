@@ -215,3 +215,25 @@ html, body {
 .listenNowContainer .footer-non-hover .facebook-link {
     top: calc(50% - 25px);
 }
+/* Listen Now sidebar holds the survey badge plus the calendar, so let it
+   grow with its contents instead of squeezing them into a fixed height. */
+.listen-sidebar {
+    position: static;
+    height: auto;
+    max-height: none;
+}
+
+.listen-sidebar .side_buttons {
+    height: auto;
+    min-height: 750px;
+    padding-bottom: 40px;
+}
+
+.listen-sidebar .side_buttons > * {
+    flex-shrink: 0;
+}
+
+.listen-sidebar #id-5 {
+    width: 170px;
+    height: 170px;
+}

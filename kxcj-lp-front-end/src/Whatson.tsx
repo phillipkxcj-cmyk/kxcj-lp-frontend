@@ -47,7 +47,7 @@ function WhatsOn() {
     <div>
       <div className="listenNowContainer whatson">
         <div className="sidebar">
-          <SideButtons currentPage={location.pathname} listenNow />
+          <SideButtons currentPage={location.pathname} listenNow survey />
         </div>
         <div className="whatsOn-content">
           {whatsOnItem && (
