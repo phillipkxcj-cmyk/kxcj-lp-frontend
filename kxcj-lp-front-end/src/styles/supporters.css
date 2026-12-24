@@ -35,25 +35,15 @@
   background-image: url("../assets/backgrounds/About_Snow.jpg");
 }
 
-/* The Supporters picture (from Sanity) has wide empty margins on both
-   sides, so zoom past them: the empty edges spill off-screen and the
-   artwork fills the page. (About page uses the same layout - not affected.) */
-.background-test-supporters:not(.about-page) .image-container-supporters {
-  overflow-x: hidden;
-}
+/* Supporters page: sponsor picture size (About page uses the same layout - not affected).
+   The picture is uploaded in Sanity; if a new one has wide empty margins it will look smaller. */
 .background-test-supporters:not(.about-page) .image-container-supporters img {
-  width: 110%;
-  max-width: 1550px;
-  flex-shrink: 0;
+  width: 70%;
+  max-width: 1000px;
 }
 
-/* Phones: zoom a bit more so the artwork fills the screen edge to edge */
 @media (max-width: 700px) {
-  .background-test-supporters:not(.about-page) .image-container-supporters {
-    padding-left: 0;
-    padding-right: 0;
-  }
   .background-test-supporters:not(.about-page) .image-container-supporters img {
-    width: 145%;
+    width: 100%;
   }
 }
